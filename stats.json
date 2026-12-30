@@ -1,27 +1,29 @@
 {
- "repo": "17-new-caledonia-apis-for-agents-by-agentpopulation",
+ "repo": "690-new-caledonia-apis-for-agents-by-agentpopulation",
  "title": "New Caledonia API endpoints",
  "kind": "country",
  "snapshot": "2026-12",
  "run": "December 2026 run",
- "rows": 17,
- "unique_urls": 17,
- "services": 1,
+ "rows": 690,
+ "unique_urls": 690,
+ "services": 10,
  "formats": {
-  "json": 17
+  "json": 690
  },
  "categories": {
+  "Navigation & Geo/Maps": 430,
+  "Government & Open Data": 243,
   "Environment": 17
  },
  "tested_range": {
   "min": "2026-12-25",
-  "max": "2026-12-25"
+  "max": "2026-12-30"
  },
  "selection_rule": "rows where `country` is `NC` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
  "files": [
   {
    "name": "data/New_Caledonia_API_Endpoints_AgentPopulation_part01.csv.gz",
-   "rows": 17
+   "rows": 690
   }
  ],
  "run_totals": {
